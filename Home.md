@@ -12,7 +12,7 @@
 ### Security
 
 - KeePassXC
-- SSH
+- [SSH](SSH)
 - PGP + YubiKey
 - 
 
