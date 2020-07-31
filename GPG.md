@@ -1,0 +1,1 @@
+- ve WSL viz https://github.com/ondras/wsl/blob/master/.bashrc
