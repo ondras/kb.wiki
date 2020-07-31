@@ -5,6 +5,7 @@
 - Tmux
 - AHK
 - Synology DS213j
+- Windows Terminal
 
 ### Development
 - VS Code
