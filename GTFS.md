@@ -58,7 +58,7 @@ FROM routes
 WHERE route_short_name = '190'
 ```
 
-```
+```sql
 SELECT departure_time
 FROM stop_times
 LEFT JOIN trips ON trips.trip_id = stop_times.trip_id
