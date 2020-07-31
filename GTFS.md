@@ -47,13 +47,13 @@ AND service_id IN (...)
 ## Před-dotazy na `stop_id` a `route_id`
 
 ```sql
-SELECT stop_id
+SELECT stop_id  -- jedno či dvě
 FROM stops 
 WHERE stop_name = 'Družná'
 ```
 
 ```sql
-SELECT route_id
+SELECT route_id  -- jedno
 FROM routes
 WHERE route_short_name = '190'
 ```
@@ -69,7 +69,7 @@ AND service_id IN (...)
 ## Před-dotaz na `trip_id`
 
 ```sql
-SELECT trip_id
+SELECT trip_id  -- pár stovek
 FROM trips
 WHERE trip_headsign = 'Smíchovské nádraží' AND route_id = ...
 AND service_id IN (...)
