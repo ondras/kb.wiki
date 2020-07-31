@@ -1,0 +1,3 @@
+- https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=50&lon=14
+- https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=50&lon=14
+- https://api.met.no/images/weathericons/svg/fair_day.svg
