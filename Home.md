@@ -11,8 +11,9 @@
 
 ### Security
 
+- KeePassXC
 - SSH
-- PGP
+- PGP + YubiKey
 - 
 
 ### Arduino
