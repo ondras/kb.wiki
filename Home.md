@@ -7,7 +7,7 @@
 - Synology DS213j
 
 ### Development
-- [VS Code](VS Code)
+- [VS Code](VS-Code)
 - [git](git)
 
 ### Security
