@@ -1,0 +1,72 @@
+# Hlavní tabulky
+
+- **Stops**
+  - `stop_id`
+  - `stop_name`
+
+- **Routes**
+  - `route_id`
+  - `route_short_name
+
+- **Calendar**
+  - `service_id`
+  - `monday`..`sunday`
+  - `start_date`, `end_date`
+
+- **Calendar dates**
+  - `service_id`
+  - `date`
+  - `exception_type` (1 = jede, 2 = nejede)
+
+- **Trips**
+  - `trip_id
+  - `service_id`
+  - `trip_headsign`
+
+- **Stop times**
+  - `stop_id`
+  - `trip_id`
+  - `departure_time`
+
+# Strategie zjištění odjezdů
+
+Vždy je nutné mít seznam `service_id`
+
+## Dotaz na vše
+
+```sql
+SELECT departure_time
+FROM stops
+LEFT JOIN stop_times ON stops.stop_id = stop_times.stop_id
+LEFT JOIN trips ON trips.trip_id = stop_times.trip_id
+LEFT JOIN routes ON routes.route_id = trips.route_id
+WHERE stop_name = 'Družná' AND trip_headsign = 'Smíchovské nádraží' AND route_short_name = '190'
+AND service_id IN (...)
+```
+
+## Před-dotazy na `stop_id` a `route_id`
+
+```sql
+SELECT stop_id
+FROM stops 
+WHERE stop_name = 'Družná'
+```
+
+```sql
+SELECT route_id
+FROM routes
+WHERE route_short_name = '190'
+```
+
+```
+SELECT departure_time
+FROM stop_times
+LEFT JOIN trips ON trips.trip_id = stop_times.trip_id
+WHERE stop_id IN (...) AND trip_headsign = 'Smíchovské nádraží' AND route_id = ...
+AND service_id IN (...)
+```
+
+# Odkazy
+
+- https://developers.google.com/transit/gtfs/reference
+- https://pid.cz/o-systemu/opendata/#h-gtfs
