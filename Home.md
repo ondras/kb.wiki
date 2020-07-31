@@ -14,7 +14,7 @@
 
 - KeePassXC
 - [SSH](SSH)
-- PGP + YubiKey
+- [GPG + YubiKey](GPG)
 - 
 
 ### Arduino
