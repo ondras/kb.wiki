@@ -4,6 +4,7 @@
 - WSL2
 - Tmux
 - AHK
+- Synology DS213j
 
 ### Development
 - VS Code
