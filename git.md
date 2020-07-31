@@ -1,0 +1,1 @@
+- https://github.com/ondras/dotfiles/blob/master/.gitconfig
