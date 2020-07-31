@@ -19,7 +19,7 @@
   - `exception_type` (1 = jede, 2 = nejede)
 
 - **Trips**
-  - `trip_id
+  - `trip_id`
   - `service_id`
   - `trip_headsign`
 
@@ -65,6 +65,23 @@ LEFT JOIN trips ON trips.trip_id = stop_times.trip_id
 WHERE stop_id IN (...) AND trip_headsign = 'Smíchovské nádraží' AND route_id = ...
 AND service_id IN (...)
 ```
+
+## Před-dotaz na `trip_id`
+
+```sql
+SELECT trip_id
+FROM trips
+WHERE trip_headsign = 'Smíchovské nádraží'
+AND service_id IN (...)
+```
+
+```sql
+SELECT departure_time
+FROM stop_times
+WHERE stop_id IN (...) AND trip_id IN (...)
+```
+
+190_625_200506
 
 # Odkazy
 
