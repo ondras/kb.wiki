@@ -1,11 +1,10 @@
 ## OŽKB
 
 ### Administration
-- WSL2
+- [WSL2](WSL2)
 - Tmux
 - AHK
 - Synology DS213j
-- Windows Terminal
 
 ### Development
 - VS Code
