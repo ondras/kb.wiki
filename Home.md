@@ -7,7 +7,7 @@
 
 ### Development
 - VS Code
-- Git
+- [git](git)
 
 ### Security
 
