@@ -71,7 +71,7 @@ AND service_id IN (...)
 ```sql
 SELECT trip_id
 FROM trips
-WHERE trip_headsign = 'Smíchovské nádraží'
+WHERE trip_headsign = 'Smíchovské nádraží' AND route_id = ...
 AND service_id IN (...)
 ```
 
@@ -80,8 +80,6 @@ SELECT departure_time
 FROM stop_times
 WHERE stop_id IN (...) AND trip_id IN (...)
 ```
-
-190_625_200506
 
 # Odkazy
 
