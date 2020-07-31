@@ -1,3 +1,16 @@
-Welcome to the kb wiki!
+# OŽKB
 
-[gtfs](GTFS)
+### Administration
+
+### Security
+
+- SSH
+- PGP
+- 
+
+### Home / IoT
+
+- MQTT
+- SNMP
+
+- [GTFS](GTFS)
