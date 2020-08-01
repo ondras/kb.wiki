@@ -27,7 +27,7 @@
 
 - MQTT
 - SNMP
-- [Node-RED](nodered)
+- [Node-RED](Node-RED)
 - [RTL_433](rtl_433)
 - [GTFS](GTFS)
 - [api.met.no](api.met.no)
