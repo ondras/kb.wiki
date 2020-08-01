@@ -1,0 +1,8 @@
+### Pluginy
+
+- https://www.npmjs.com/package/node-red-contrib-influxdb
+- https://www.npmjs.com/package/node-red-contrib-rtl_433
+- https://www.npmjs.com/package/node-red-node-ping
+- https://www.npmjs.com/package/node-red-node-snmp
+
+
