@@ -26,9 +26,9 @@
 ### Home / IoT
 
 - MQTT
-- SNMP
+- [SNMP](SNMP)
 - [Node-RED](Node-RED)
 - [RTL_433](rtl_433)
 - [GTFS](GTFS)
 - [api.met.no](api.met.no)
-- [InfluxDB](influx)
+- [InfluxDB](InfluxDB)
