@@ -1,4 +1,4 @@
-Nebrat z balicku, ale primo z upstreamu.
+Nebrat z balíčku, ale přímo z upstreamu.
 
 ```sh
 wget -qO- https://repos.influxdata.com/influxdb.key | sudo apt-key add -
