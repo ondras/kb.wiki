@@ -30,7 +30,21 @@
 
 # Strategie zjištění odjezdů
 
-Vždy je nutné mít seznam `service_id`
+Vždy je nutné mít seznam `service_id`:
+
+```sql
+SELECT service_id
+FROM calendar 
+WHERE ${dow}=1 AND start_date <= '${d}' AND end_date >= '${d}'
+
+UNION SELECT service_id
+FROM calendar_dates
+WHERE date = '${d}' AND exception_type = 1
+
+EXCEPT SELECT service_id
+FROM calendar_dates
+WHERE date = '${d}' AND exception_type=2
+```
 
 ## Dotaz na vše
 
