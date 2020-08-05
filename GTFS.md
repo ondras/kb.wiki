@@ -122,6 +122,6 @@ WHERE
 
 # Odkazy
 
-- https://gist.github.com/ondras/a524e89872d29f20ba399fe49dcaa770
+- https://gist.github.com/ondras/a524e89872d29f20ba399fe49dcaa770 (sqlite schema a import)
 - https://developers.google.com/transit/gtfs/reference
 - https://pid.cz/o-systemu/opendata/#h-gtfs
