@@ -30,7 +30,7 @@
 
 # Strategie zjištění odjezdů
 
-Vždy je nutné mít seznam `service_id`:
+## Pokud chceme dopředu seznam `service_id`:
 
 ```sql
 SELECT service_id
@@ -46,7 +46,7 @@ FROM calendar_dates
 WHERE date = '${d}' AND exception_type=2
 ```
 
-## Dotaz na vše
+## Dotaz na vše kromě `service_id`
 
 ```sql
 SELECT departure_time
@@ -93,6 +93,31 @@ AND service_id IN (...)
 SELECT departure_time
 FROM stop_times
 WHERE stop_id IN (...) AND trip_id IN (...)
+```
+
+## Spojení `service_id` a `departure_time`
+
+```sql
+SELECT departure_time
+FROM stop_times
+LEFT JOIN trips ON trips.trip_id = stop_times.trip_id
+WHERE 
+    stop_id IN (
+        ${...} 
+    )
+    AND trip_headsign = ${...}
+    AND route_id = ${...}
+    AND service_id IN (
+        SELECT service_id
+        FROM calendar 
+        WHERE ${dow}=1 AND start_date <= '${d}' AND end_date >= '${d}'
+        UNION SELECT service_id
+        FROM calendar_dates
+        WHERE date = '${d}' AND exception_type = 1
+        EXCEPT SELECT service_id
+        FROM calendar_dates
+        WHERE date = '${d}' AND exception_type=2
+    )
 ```
 
 # Odkazy
