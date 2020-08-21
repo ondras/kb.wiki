@@ -1,3 +1,9 @@
+### Přístup k BT
+```sh
+sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
+```
+
+
 ### Pluginy
 
 - https://www.npmjs.com/package/node-red-contrib-influxdb
