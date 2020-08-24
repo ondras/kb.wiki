@@ -4,7 +4,7 @@
 - [WSL2](WSL2)
 - Tmux
 - AHK
-- [Synology DS213j](Synology DS213j)
+- [Synology DS213j](Synology-DS213j)
 
 ### Development
 - [VS Code](VS-Code)
