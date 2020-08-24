@@ -1,4 +1,4 @@
-### LaserJet 1020
+## LaserJet 1020
 
 1. `cd /usr/lib/udev/script`
 1. `vim printer-usbdev-check.py`, na konec `check_printer_add` přidat:
