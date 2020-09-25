@@ -2,8 +2,8 @@
 
 ### Administration
 - [WSL2](WSL2)
-- [Tmux]
-- [AHK]
+- [Tmux](Tmux)
+- [AHK](AHK)
 - [Synology DS213j](Synology-DS213j)
 
 ### Development
