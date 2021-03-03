@@ -5,14 +5,14 @@
 
 ### Bootstrap z Yubikey
 
-```
+```sh
 gpg --import public.key
 gpg --card-status
 ```
 
 ### GPG agent forwardovaný na špatný x-display
 
-```
+```sh
 killall gpg-agent
 rm -rf /var/run/user/1001/gnupg
 echo test | gpg -s  # pusti agenta
