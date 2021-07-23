@@ -1,5 +1,5 @@
 - https://github.com/ondras/wsl
-- mount jako ` \\wsl2$\distro\`
+- mount jako ` \\wsl$\distro\`
 
 ### Windows Terminal
 
