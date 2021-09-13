@@ -5,6 +5,7 @@
 - [Tmux](Tmux)
 - [AHK](AHK)
 - [Synology DS213j](Synology-DS213j)
+- [Logování](logs)
 
 ### Development
 - [VS Code](VS-Code)
