@@ -15,5 +15,5 @@ $ systemctl restart systemd-journald
 ## stdout/stderr z procesu přidávat do syslogu
 
 ```sh
-| tee >(logger -t rri)
+| tee >(logger -t jmeno-aplikace)
 ```
