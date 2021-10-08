@@ -6,6 +6,7 @@
 - [AHK](AHK)
 - [Synology DS213j](Synology-DS213j)
 - [Logování](logs)
+- [Proměnné prostředí](env)
 
 ### Development
 - [VS Code](VS-Code)
