@@ -13,7 +13,7 @@
 - [git](git)
 
 ### Grafika
-- [WebGL]
+- [WebGL](WebGL)
 
 ### Security
 
