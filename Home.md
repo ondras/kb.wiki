@@ -12,6 +12,9 @@
 - [VS Code](VS-Code)
 - [git](git)
 
+### Grafika
+- [WebGL]
+
 ### Security
 
 - KeePassXC
