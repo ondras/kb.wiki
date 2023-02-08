@@ -7,10 +7,13 @@
 - [Synology DS213j](Synology-DS213j)
 - [Logování](logs)
 - [Proměnné prostředí](env)
+- [Caddy](Caddy)
+- [docker compose](docker-compose)
 
 ### Development
 - [VS Code](VS-Code)
 - [git](git)
+- [micro](micro)
 
 ### Grafika
 - [WebGL](WebGL)
