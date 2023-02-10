@@ -9,7 +9,7 @@
 - [Proměnné prostředí](env)
 - [Caddy](Caddy)
 - [Docker](Docker)
-- [docker compose](docker-compose)
+  - [docker compose](docker-compose)
 
 ### Development
 - [VS Code](VS-Code)
