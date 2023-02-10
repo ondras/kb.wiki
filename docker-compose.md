@@ -1,0 +1,27 @@
+## Příkazy
+
+- `docker compose up` bere defaultní (viz níže)
+- `docker compose -f neco.yml` bere explicitní
+- `docker compose -p jmeno` bere bežící
+
+Pořadí parametrů: 
+  - `docker compose -f neco.yml up -d`
+  - před *command* (**up**) se dávají parametry pro compose, za command se dávají parametry pro command
+
+
+## yaml
+
+- defaultní jméno je `compose.yaml`
+- externí síť:
+```yaml
+networks:
+  default:
+    external: true
+    name: ...
+```
+- externí volume:
+```yaml
+volumes:
+  ...:
+    external: true
+```
