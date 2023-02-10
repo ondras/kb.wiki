@@ -34,4 +34,4 @@ extra_hosts:
   - "host.docker.internal:host-gateway"
 ```
 
-...host pak bude přístupný jako host.docker.internal.
+...host pak bude přístupný jako `host.docker.internal`.
