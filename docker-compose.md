@@ -25,3 +25,13 @@ volumes:
   ...:
     external: true
 ```
+
+## Spojení z kontejneru na port host systému
+
+Do definice service v compose file přidat:
+```yaml
+extra_hosts:
+  - "host.docker.internal:host-gateway"
+```
+
+...host pak bude přístupný jako host.docker.internal.
