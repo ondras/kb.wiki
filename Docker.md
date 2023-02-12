@@ -1,4 +1,8 @@
-## Metriky
+## Multi-platform build
+
+1. nainstalovat buildx/buildkit komponentu: `apt install docker-buildx-plugin` (to přebije volání `docker build` na `docker buildx`)
+
+## Metriky (nestojí za nic)
 
 Do `/etc/docker/daemon.json`:
 ```
