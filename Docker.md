@@ -1,11 +1,23 @@
 ## Multi-platform build
 
-1. nainstalovat buildx/buildkit komponentu: `apt install docker-buildx-plugin` (to přebije volání `docker build` na `docker buildx`)
+1. nainstalovat buildx/buildkit komponentu:
+    ```sh
+    apt install docker-buildx-plugin
+    ```
+    (to přebije volání `docker build` na `docker buildx`)
+1. vyrobit multi-arch builder:
+    ```sh
+    docker buildx create --name mybuilder --driver docker-container --bootstrap
+    ```
+1. přepnout na něj:
+   ```sh
+   docker buildx use mybuilder
+   ```
 
 ## Metriky (nestojí za nic)
 
 Do `/etc/docker/daemon.json`:
-```
+```json
 {
   "metrics-addr" : "adresa-dockeroveho-interface:9323",
   "experimental" : true
