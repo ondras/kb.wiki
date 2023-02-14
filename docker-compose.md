@@ -35,3 +35,9 @@ extra_hosts:
 ```
 
 ...host pak bude přístupný jako `host.docker.internal`.
+
+## Názvy kontejnerů
+
+Při použití `compose` dostane každý kontejner dva aliasy, pomocí kterých je dostupný v ručně vytvořeném bridgi:
+  1. název service (klíč z `services`)
+  1. název kontejneru (buď ručně uvedený v `services.cosi.container_name`, nebo autogenerovaný)
