@@ -10,6 +10,7 @@
 - [Caddy](Caddy)
 - [Docker](Docker)
   - [docker compose](docker-compose)
+- [Traefik](Traefik)
 
 ### Development
 - [VS Code](VS-Code)
