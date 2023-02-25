@@ -8,7 +8,6 @@ Pořadí parametrů:
   - `docker compose -f neco.yml up -d`
   - před *command* (**up**) se dávají parametry pro compose, za command se dávají parametry pro command
 
-
 ## yaml
 
 - defaultní jméno je `compose.yaml`
@@ -25,6 +24,12 @@ volumes:
   ...:
     external: true
 ```
+
+## Životní cyklus kontejneru
+
+  1. `docker compose restart` -> kontejner zůstává
+  1. `docker compose down` -> kontejner se smaže
+  1. `docker compose up --force-recreate` -> (re)start + znovuvytvoření kontejneru
 
 ## Spojení z kontejneru na port host systému
 
