@@ -13,6 +13,10 @@
    ```sh
    docker buildx use mybuilder
    ```
+1. použít:
+   ```sh
+   docker buildx build . --platform=linux/amd64,linux/arm64 -t some/tag --push
+   ```
 
 ## Metriky (nestojí za nic)
 
