@@ -36,5 +36,11 @@ virtual_mailbox_maps = mysql:/etc/postfix/ext/virtual_mailbox_maps.cf
 ## SMTPd rozhraní
 
 Ideálně dvě:
-1. veřejné/příchozí (port 25, smtpd_tls_security_level=may, smtpd_milters=rspamd)
-1. autorizované/odchozí (port 587 submission, smtpd_tls_security_level=encrypt, smtpd_milters=nic)
+1. veřejné/příchozí (port 25, smtpd_tls_security_level=may)
+1. autorizované/odchozí (port 587 submission, smtpd_tls_security_level=encrypt)
+
+## Dovecot + redirect
+Drobná komplikace jsou přeposílky způsobené pravidlem `redirect` při sieve filtrování (během doručení). Ty ke své funkci potřebují:
+
+1. Aby se z Dovecotu dal odeslat e-mail. Defaultní chování je pomocí `/usr/sbin/sendmail` (lze překonfigurovat), nebo zadáním SMTP submission serveru (`submission_host`).
+2. Aby byl `submission_host` ochoten přeposlat zprávu. Pokud je to veřejné rozhraní postfixu (port 25), tak je možné použít `permit_mynetworks` jako zdroj autorizace (a dovecot musí být v `$mynetworks`).
