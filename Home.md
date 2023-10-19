@@ -12,6 +12,7 @@
   - [docker compose](docker-compose)
 - [Traefik](Traefik)
 - [postfix a další e-mailové komponenty](postfix)
+- [MySQL](MySQL)
 
 ### Development
 - [VS Code](VS-Code)
