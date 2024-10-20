@@ -1,3 +1,11 @@
+## Práva k daemonu
+
+```sh
+gpasswd -a docker ondras
+newgrp docker  # refresh prav bez nutnosti logoutu
+```
+
+
 ## Multi-platform build
 
 1. nainstalovat buildx/buildkit komponentu:
