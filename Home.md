@@ -27,7 +27,7 @@
 - KeePassXC
 - [SSH](SSH)
 - [GPG + YubiKey](GPG)
-- 
+- [SplitMix32](SplitMix32)
 
 ### Arduino
 - IDE
